@@ -1,0 +1,22 @@
+                   Monthly Climatological Summary for Jun 2025
+
+Name: SanCapWeather.com   City: Sanibel   State: FL
+Elevation: 2 ft  Lat: N 26° 28' 07"   Lon: E 082° 09' 36"
+
+                  Temperature (°F), Rain (in), Wind Speed (mph)
+
+                                      Heat  Cool        Avg
+    Mean                              Deg   Deg         Wind                 Dom
+Day Temp  High   Time   Low    Time   Days  Days  Rain  Speed High   Time    Dir
+----------------------------------------------------------------------------------
+30  80.5  89.7   12:23  73.4   19:13   0.0   8.9  0.70   0.5  13.0   19:20    SE
+----------------------------------------------------------------------------------
+    80.5  89.7    30    73.4    30     0.0   8.9  0.70   0.5  13.0    30      SE
+
+Max >=  80.0:  1
+Max <=  32.0:  0
+Min <=  32.0:  0
+Min <=   0.0:  0
+Max Rain: 0.70 on day 30
+Days of Rain: 1 (>= 0.01 in)  1 (>= 0.10 in)  0 (>= 1.00 in)
+Heat Base: 65.0  Cool Base: 65.0  Method: Integration

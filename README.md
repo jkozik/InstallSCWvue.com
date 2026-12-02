@@ -1,4 +1,7 @@
 # InstallSCWvue.com
+
+> **Retired December 2026.** sancapweather.com now runs on WeeWX ([InstallSCWvueWeewx.com](https://github.com/jkozik/InstallSCWvueWeewx.com)), and the Cumulus VM has been shut down. The Cumulus data and reports (June 2025 – December 2026) are archived in [`history/`](history/README.md).
+
 This is an evolution of the [InstallSCW.com](https://github.com/jkozik/InstallSCW.com) repository.
 
 I needed to change out the [WS-2000](https://ambientweather.com/ws-2000-smart-weather-station?utm_id=go_cmp-17798158262_adg-_ad-__dev-c_ext-_prd-WS-2000_mca-147779820_sig-CjwKCAjwprjDBhBTEiwA1m1d0lH0KqdBQ3YpcmC_u7IZju7K7J7v9q7Shh6HU2JMoKV8tFgZeP7QHRoC4AAQAvD_BwE&utm_source=google&gad_source=1&gad_campaignid=17416650847&gbraid=0AAAAAD_pbGdb8MgtO3hbk610YAHQoY2ij&gclid=CjwKCAjwprjDBhBTEiwA1m1d0lH0KqdBQ3YpcmC_u7IZju7K7J7v9q7Shh6HU2JMoKV8tFgZeP7QHRoC4AAQAvD_BwE) weather station that runs [https://sancapweather.com](https://sancapweather.com) with a [Davis Vantage Vue](https://ambientweather.com/ws-2000-smart-weather-station?utm_id=go_cmp-17798158262_adg-_ad-__dev-c_ext-_prd-WS-2000_mca-147779820_sig-CjwKCAjwprjDBhBTEiwA1m1d0lH0KqdBQ3YpcmC_u7IZju7K7J7v9q7Shh6HU2JMoKV8tFgZeP7QHRoC4AAQAvD_BwE&utm_source=google&gad_source=1&gad_campaignid=17416650847&gbraid=0AAAAAD_pbGdb8MgtO3hbk610YAHQoY2ij&gclid=CjwKCAjwprjDBhBTEiwA1m1d0lH0KqdBQ3YpcmC_u7IZju7K7J7v9q7Shh6HU2JMoKV8tFgZeP7QHRoC4AAQAvD_BwE). 
